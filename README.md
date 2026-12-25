@@ -1,6 +1,6 @@
 # Rumah Jahit Aini - Sistem Informasi Jahit (Frontend)
 
-Pemesanan jahitan online untuk pelanggan dan panel kelola untuk penjahit dan admin, dibuat dengan **HTML5, CSS3, dan JavaScript** saja (tanpa PHP dan tanpa server database).
+Pemesanan jahitan online untuk pelanggan dan panel kelola untuk penjahit dan admin.
 
 - Situs pelanggan: `index.html`
 - Panel penjahit dan admin: `panel/index.html`
