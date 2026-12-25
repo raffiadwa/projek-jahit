@@ -38,12 +38,7 @@ Target pengguna aplikasi ini adalah pelanggan yang ingin memesan dan memantau pr
 | 7 | Manajemen penjahit, performa & laporan | Admin & Penjahit | Admin mengelola data dan akun penjahit serta memantau tabel kinerja dan distribusi bintang ulasan; laporan pendapatan interaktif menampilkan grafik batang per hari, minggu, bulan, dan tahun (beserta tombol cetak dan fitur *Atur ulang data demo*). |
 | 8 | Autentikasi peran & keamanan demo | Pelanggan, Penjahit, Admin | Login berbasis peran dengan penyimpanan *hash* SHA-256 di sisi klien (khusus demonstrasi) serta pembatasan sementara setelah 5 kali percobaan login pelanggan yang gagal. |
 
-## 4. Teknologi yang Digunakan
-* **Teknologi frontend:** HTML5, CSS3 (desain kustom tema maroon di `assets/css/style.css` dengan dukungan cetak `@media print` dan `prefers-reduced-motion`), JavaScript (Vanilla ES6, SPA *hash routing*), **Bootstrap v5.3.3** (disimpan lokal), **Bootstrap Icons v1.11.3** (disimpan lokal), serta font **Poppins** (`400`, `500`, `600`, `700` format `.woff2`, disimpan lokal).
-* **Sumber data:** Data simulasi JSON lokal (`data/seed.json` dengan cadangan `assets/js/seed.js` untuk mode `file://`), disalin dan disimpan di `localStorage` browser (kunci `jahit.data.v1`) serta `sessionStorage` untuk sesi panel staf.
-* **Hosting:** GitHub Pages (deploy statis dari branch `main`, folder `/(root)`, dengan berkas `.nojekyll`).
-
-## 5. Alur Pengguna
+## 4. Alur Pengguna
 * **Alur Pelanggan:**
   1. Membuka beranda untuk melihat ringkasan layanan, daftar penjahit, rating, dan ulasan terbaru, lalu masuk ke **Katalog Model** untuk menyaring model berdasarkan layanan.
   2. Memilih model atau langsung menuju **Pesan Jahitan**; bila belum masuk, sistem mengarahkan ke halaman **Masuk / Daftar** dan mengembalikan pengguna ke formulir pesanan setelah autentikasi.
