@@ -2,11 +2,6 @@
 
 Pemesanan jahitan online untuk pelanggan dan panel kelola untuk penjahit dan admin.
 
-- Situs pelanggan: `index.html`
-- Panel penjahit dan admin: `panel/index.html`
-- Data awal (JSON lokal): `data/seed.json`. Perubahan disimpan di browser (localStorage).
-- Panduan pasang dan hosting: `docs/PANDUAN.md`
-
 Akun contoh (password semua `admin123`)
 
 | Peran | Login |
