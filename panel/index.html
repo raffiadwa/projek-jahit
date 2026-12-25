@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Panel | Rumah Jahit Aini</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#4a1c26">
+    <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+    <link rel="preload" href="../assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link href="../assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../assets/css/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="../assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+<a class="skip-link" href="#isi">Langsung ke isi halaman</a>
+<div id="app"><div class="text-muted py-5 text-center">Memuat...</div></div>
+
+<div class="modal fade" id="modalApp" tabindex="-1" aria-labelledby="modalJudul" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <form class="modal-content" id="modalForm" novalidate>
+            <div class="modal-header"><h2 class="modal-title fs-5" id="modalJudul"></h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button></div>
+            <div class="modal-body" id="modalIsi"></div>
+            <div class="modal-footer"><div id="modalGalat" class="me-auto text-danger small" role="alert"></div>
+                <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Batal</button>
+                <button type="submit" class="btn btn-primary" id="modalSimpan">Simpan</button></div>
+        </form>
+    </div>
+</div>
+<noscript><div class="container my-4"><div class="alert alert-warning">Panel ini membutuhkan JavaScript. Aktifkan JavaScript di browser Anda.</div></div></noscript>
+<script>window.APP_ROOT = "../";</script>
+<script src="../assets/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/js/seed.js"></script>
+<script src="../assets/js/core.js"></script>
+<script src="../assets/js/panel.js"></script>
+<script src="../assets/js/panel-pesanan.js"></script>
+<script src="../assets/js/panel-master.js"></script>
+<script src="../assets/js/panel-laporan.js"></script>
+<script src="../assets/js/panel-start.js"></script>
+</body>
+</html>
